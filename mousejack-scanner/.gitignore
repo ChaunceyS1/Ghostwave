@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Arduino build
+build/
+*.hex
+*.bin
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets — never commit real credentials
+secrets.h
+config.local.*
